@@ -1,0 +1,26 @@
+# Entorno Python (Poetry)
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Salida de mkdocs (docs/ es fuente, site/ es build)
+site/
+
+# Modelos descargados en tiempo de ejecución
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Entorno y SO
+.env
+.env.*
+.DS_Store
